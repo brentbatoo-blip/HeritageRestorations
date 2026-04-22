@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Restorations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+<nav>
+    <h1>Heritage Restorations</h1>
+
+    <div class="menu-toggle" id="menu-toggle">
+        &#8942;
+    </div>
+
+    <ul id="nav-links">
+        <li><a href="details.html#home">Home</a></li>
+        <li><a href="details.html#services">Services</a></li>
+        <li><a href="details.html#gallery">Gallery</a></li>
+        <li><a href="details.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Preserving History, Restoring Beauty</h2>
+        <p>Expert care for antique furniture, artifacts, and timeless treasures.</p>
+        <p><span class="bold-text">"Time is Beauty, so don't let Beauty get lost in time"</span></p>
+        <a href="details.html#gallery" class="button">View Our Work</a>
+    </section>
+
+    <!-- Services -->
+    <section class="features">
+        <div class="card">
+            <h3>Furniture Restoration</h3>
+            <p>Bringing worn pieces back to life with care and craftsmanship.</p>
+        </div>
+        <div class="card">
+            <h3>Artifact Preservation</h3>
+            <p>Protecting historical items for future generations.</p>
+        </div>
+        <div class="card">
+            <h3>Custom Refinishing</h3>
+            <p>Enhancing original beauty while respecting its history.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>Heritage Restorations</h3>
+            <p>Preserving history through craftsmanship and care.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="details.html#home">Home</a></li>
+                <li><a href="details.html#services">Services</a></li>
+                <li><a href="details.html#gallery">Gallery</a></li>
+                <li><a href="details.html#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>brentbatoon@gmail.com</p>
+            <p>Danao City</p>
+        </div>
+
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <p class="footer-bottom">© 2026 Heritage Restorations</p>
+</footer>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

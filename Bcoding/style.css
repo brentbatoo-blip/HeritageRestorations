@@ -1,0 +1,422 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f2e9dc;
+    color: #4b3f2f;
+
+    position: relative; /* ADD THIS */
+    z-index: 1;          /* ADD THIS */
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("istockphoto-1459191209-612x612.jpg"); /* or your image link */
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.70;
+
+    z-index: -1;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background-color: #e4d6c3;
+    border-bottom: 1px solid #cbb896;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+nav h1 {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4b3f2f;
+    font-size: 14px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-color: #ede3d2;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid #a68b6b;
+    background-color: transparent;
+    color: #4b3f2f;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background-color: #d8c3a5;
+    transform: scale(1.05);
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+    gap: 30px;
+}
+
+.bold-text {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.card {
+    background-color: #e4d6c3;
+    padding: 25px;
+    width: 260px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #cbb896;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 30px rgba(75, 63, 47, 0.25);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* Quote Section */
+.quote {
+    text-align: center;
+    padding: 60px 20px;
+    font-style: italic;
+    background-color: #f7f0e6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e4d6c3;
+    border-top: 1px solid #cbb896;
+}
+
+body {
+    margin: 0;
+}
+
+/* Each section becomes a "beige paper card" */
+.content-box {
+    background-color: rgba(242, 233, 220, 0.92); /* semi-transparent beige */
+    margin: 60px auto;
+    padding: 60px 80px;
+    max-width: 900px;
+
+    border: 1px solid #cbb896;
+    border-radius: 8px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+    line-height: 1.8;
+}
+
+/* Section titles */
+.content-box h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph spacing */
+.content-box p {
+    margin-bottom: 15px;
+}
+
+/* Smooth spacing between sections */
+html {
+    scroll-behavior: smooth;
+}
+
+.home-panel h2 {
+    font-size: 42px;       /* bigger header */
+    font-weight: 700;      /* bold */
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Paragraph styling inside home */
+.home-panel p {
+    font-size: 15px;       /* smaller text */
+    line-height: 1.8;      /* readable spacing */
+    margin-bottom: 18px;
+}
+
+/* Service blocks inside services section */
+.service-item {
+    margin-top: 30px;
+    padding: 20px;
+
+    background-color: rgba(228, 214, 195, 0.6); /* lighter beige layer */
+    border: 1px solid #cbb896;
+    border-radius: 6px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for subtle lift */
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Service titles */
+.service-item h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Service text */
+.service-item p {
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+
+/* Contact section layout */
+.contact-info {
+    margin-top: 30px;
+    padding: 20px;
+
+    background-color: rgba(228, 214, 195, 0.6);
+    border: 1px solid #cbb896;
+    border-radius: 6px;
+}
+
+/* Contact headings */
+.contact-info h3 {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Contact text */
+.contact-info p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* Gallery grid layout */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Each gallery item */
+.gallery-item {
+    background-color: rgba(228, 214, 195, 0.6);
+    border: 1px solid #cbb896;
+    border-radius: 6px;
+    padding: 15px;
+
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect (very important for visual appeal) */
+.gallery-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Images styling */
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #cbb896;
+}
+
+/* Caption text */
+.gallery-item p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* =====================
+   HAMBURGER MENU
+===================== */
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #e4d6c3;
+    border-top: 1px solid #cbb896;
+    padding: 40px 20px 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-brand h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #4b3f2f;
+    transition: 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #000;
+}
+
+.footer-divider {
+    height: 1px;
+    background-color: #cbb896;
+    margin: 25px 0 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* =====================
+   MOBILE FIXES
+===================== */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    nav h1 {
+        font-size: 18px;
+    }
+
+    /* Show hamburger */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide nav links */
+    nav ul {
+        position: absolute;
+        top: 70px;
+        right: 10px;
+        background-color: #e4d6c3;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+        padding: 15px;
+        border: 1px solid #cbb896;
+        border-radius: 6px;
+    }
+
+    /* Show when clicked */
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    /* Fix oversized sections */
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 15px;
+    }
+
+    .content-box {
+        padding: 30px 20px;
+        margin: 30px 15px;
+    }
+
+    .gallery-item img {
+        height: 150px;
+    }
+}
